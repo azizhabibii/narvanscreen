@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr" data-saat="gunduz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akıllı ev teklifi alın | narvanscreen</title>
+<meta name="claude:search" content="Türkçe akıllı ev teklif sitesi. Ziyaretçi ev tipini, oda düzenini, alanı ve istediği sistemleri seçer; göl kenarındaki gerçekçi 3B evde ışık, perde ve kapı canlanır, mimari plan da görülebilir. Sonunda teklif isteği WhatsApp veya e-posta mesajı olarak hazırlanır. Smart home quote configurator.">
+<meta name="description" content="Evinizi tarif edin, akıllı ev sistemlerinin evinizde nasıl çalıştığını izleyin, teklifiniz WhatsApp veya e-posta ile gelsin.">
+<meta name="theme-color" content="#5f8fbf">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23090b0d'/%3E%3Cpath d='M8 8h16v16H8z' fill='%23ffd7a3'/%3E%3Cpath d='M15 8h2v16h-2z' fill='%23090b0d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stil.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+</head>
+<body>
+<div id="sahne" aria-hidden="true"></div>
+<div id="etiketler" aria-hidden="true"></div>
+<header>
+  <p id="marka"><strong id="firma"></strong><span>Akıllı ev sistemleri</span></p>
+  <div id="araclar" hidden>
+    <div class="saat" id="saat" role="radiogroup" aria-label="Günün saati">
+      <label><input type="radio" name="saat" value="gunduz" checked><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><span>Gündüz</span></label>
+      <label><input type="radio" name="saat" value="aksam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 16a5 5 0 0 1 10 0M2.5 16h19M6 20h12M12 4.5v3M4.8 8.3l1.9 1.9M19.2 8.3l-1.9 1.9"/></svg><span>Akşam</span></label>
+      <label><input type="radio" name="saat" value="gece"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.2A8 8 0 0 1 9.8 4.5a8 8 0 1 0 9.7 9.7z"/></svg><span>Gece</span></label>
+    </div>
+    <button type="button" class="tus" id="planDugme" aria-pressed="false" aria-label="Mimari plan"><span class="genis">Mimari plan</span><span class="dar">Plan</span></button>
+  </div>
+</header>
+<div class="gok">
+  <p id="yukleniyor" role="status">Eviniz kuruluyor</p>
+  <div id="senaryo" role="group" aria-label="Akıllı ev senaryoları" hidden></div>
+  <div id="planKart" hidden><div id="plan"></div><ul id="lejant" aria-label="Plandaki semboller"></ul></div>
+</div>
+<main id="zemin">
+  <section id="icerik"></section>
+  <footer>
+    <nav aria-label="Teklif adımları"><ol id="adimlar"></ol></nav>
+    <button type="button" class="tus" id="geri" aria-label="Geri"><span class="genis">Geri</span><svg class="dar" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+    <button type="button" class="isikli" id="ileri"></button>
+  </footer>
+</main>
+<script src="katalog.js"></script>
+<script src="proje.js"></script>
+<script src="plan.js"></script>
+<script src="model.js"></script>
+<script src="doga.js"></script>
+<script src="yasam.js"></script>
+<script src="sahne.js"></script>
+<script src="arayuz.js"></script>
+</body>
+</html>
